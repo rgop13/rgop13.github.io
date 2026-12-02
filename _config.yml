@@ -6,7 +6,7 @@ google_analytics: # Tracking ID, e.g. "UA-000000-01"
 
 # Search engine ownership verification (Search Console / Naver Search Advisor).
 # Paste only the token (the content="..." value) in double quotes; the meta tag is emitted only when set.
-google_site_verification:
+google_site_verification: "FA7YK2UyQrwCacErkRxPNEGjvN4ec26GCBulJEWlr9M"
 naver_site_verification:
 
 # Author
