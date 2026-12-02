@@ -4,15 +4,27 @@ baseurl: ""
 url: "https://rgop13.github.io"
 google_analytics: # Tracking ID, e.g. "UA-000000-01"
 
+# Search engine ownership verification (Search Console / Naver Search Advisor).
+# Paste only the token (the content="..." value) in double quotes; the meta tag is emitted only when set.
+google_site_verification:
+naver_site_verification:
+
 # Author
 author:
   name: Junyoung Son
+  # Korean name / school are not shown in the page body; they go only into <head>
+  # (meta description, JSON-LD) and the profile photo alt so Hangul name queries match.
+  name_ko: 손준영
+  university_ko: 고려대학교
   desc: NLP & AI Lab., Korea University
+  orcid: https://orcid.org/0000-0002-4142-6927
   email: s0ny@korea.ac.kr
   selfie: assets/img/profile3.jpeg
 
 # Build settings
 markdown: kramdown
+plugins:
+  - jekyll-sitemap   # emits /sitemap.xml and /robots.txt; on the GitHub Pages allowlist
 
 # Assets
 sass:

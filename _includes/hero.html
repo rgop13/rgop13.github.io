@@ -9,6 +9,6 @@
       </ul>
     </div>
     <img class="hero__photo" src="{{ site.author.selfie | prepend: '/' | relative_url }}"
-         alt="Portrait of {{ site.author.name }}" width="200" height="250">
+         alt="Portrait of {{ site.author.name }}{% if site.author.name_ko %} ({{ site.author.name_ko }}){% endif %}" width="200" height="250">
   </div>
 </header>
