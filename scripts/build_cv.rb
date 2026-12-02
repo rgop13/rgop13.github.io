@@ -129,7 +129,9 @@ GROUPS = [
 
 md << '## Publications'
 md << ''
-md << '\* equal contribution'
+legend = ['\* equal contribution']
+legend << '† corresponding author' if pubs.any? { |p| p['authors'].any? { |a| a['corresponding'] } }
+md << legend.join(' · ')
 md << ''
 GROUPS.each do |key, name|
   group = pubs.select { |p| p['group'] == key }
@@ -139,7 +141,9 @@ GROUPS.each do |key, name|
   group.each do |p|
     authors = p['authors'].map do |a|
       name_md = a['me'] ? "**#{esc(a['name'])}**" : esc(a['name'])
-      a['equal'] ? "#{name_md}\\*" : name_md
+      name_md = "#{name_md}\\*" if a['equal']
+      name_md = "#{name_md}†" if a['corresponding']
+      name_md
     end.join(', ')
     venue = p['venue'].to_s
     venue = "#{venue}, #{p['year']}" unless venue.match?(/\b#{p['year']}\b/)

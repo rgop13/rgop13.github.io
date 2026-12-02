@@ -6,7 +6,7 @@ fails = []
 
 counts = pubs.group_by { |p| p['group'] }.transform_values(&:size)
 fails << "group counts #{counts}" unless counts == {
-  'intl-conference' => 7, 'intl-journal' => 3, 'domestic' => 11, 'preprint' => 1 }
+  'intl-conference' => 8, 'intl-journal' => 3, 'domestic' => 11, 'preprint' => 1 }
 fails << "no selected publications" unless pubs.any? { |p| p['selected'] }
 fails << "projects != 8" unless projects.size == 8
 

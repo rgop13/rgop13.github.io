@@ -1,3 +1,18 @@
+- id: schemaprism-aaai2027
+  selected: true
+  group: intl-conference
+  title: "SchemaPrism: A Diagnostic Benchmark for Profiling LLMs' Schema Linking Capability in Text-to-SQL"
+  url: https://aaai.org/conference/aaai/aaai-27/
+  venue: "The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), Main Technical Track"
+  venue_short: AAAI
+  year: 2027
+  authors:
+    - { name: Myunghoon Kang, equal: true }
+    - { name: Junyoung Son, me: true, equal: true }
+    - { name: Chanhee Park }
+    - { name: Enamul Hoque Prince }
+    - { name: Heuiseok Lim, corresponding: true }
+
 - id: dart-emnlp2026
   selected: true
   group: intl-conference
